@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" fill="none">
+<rect width="1200" height="760" rx="42" fill="url(#a)"/>
+<rect x="72" y="78" width="1056" height="604" rx="34" fill="#FFFFFF" fill-opacity=".18"/>
+<rect x="120" y="140" width="250" height="470" rx="28" fill="#F9F4FF" fill-opacity=".8"/>
+<rect x="410" y="140" width="640" height="94" rx="24" fill="#FFF7FB" fill-opacity=".82"/>
+<rect x="410" y="270" width="300" height="156" rx="24" fill="#F3EAFF" fill-opacity=".82"/>
+<rect x="750" y="270" width="300" height="156" rx="24" fill="#FBEAF5" fill-opacity=".82"/>
+<rect x="410" y="462" width="640" height="148" rx="24" fill="#FFF6FD" fill-opacity=".82"/>
+<defs><linearGradient id="a" x1="80" y1="54" x2="1066" y2="706" gradientUnits="userSpaceOnUse"><stop stop-color="#A085FF"/><stop offset="1" stop-color="#F6B6DE"/></linearGradient></defs>
+</svg>
